@@ -34,6 +34,7 @@
       "end": "editor::MoveToEndOfLine",
       "shift-end": ["editor::SelectToEndOfLine", { "stop_at_soft_wraps": true }],
       "delete": "editor::Delete",
+      "ctrl-backspace": ["editor::DeleteToPreviousWordStart", { "ignore_newlines": false, "ignore_brackets": false }],
       "ctrl-a": "editor::SelectAll",
       "ctrl-x": "editor::Cut",
       "ctrl-c": "editor::Copy",
