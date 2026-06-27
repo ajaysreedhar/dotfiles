@@ -9,12 +9,13 @@
       "f1": "zed::OpenSettings",
       "f2": "zed::OpenKeymap",
       "f4": "theme_selector::Toggle",
-      "f11": "zed::ToggleFullScreen"
-    }
+      "f11": "zed::ToggleFullScreen",
+    },
   },
   {
     "context": "Editor",
     "bindings": {
+      "ctrl-space": "editor::AcceptEditPrediction",
       "escape": "editor::Cancel",
       "backspace": "editor::Backspace",
       "pageup": "editor::PageUp",
@@ -44,14 +45,14 @@
       "ctrl-shift-space": "editor::Format",
       "f12": "pane::SplitVertical",
       "shift-f6": "editor::Rename",
-      "alt-enter": "editor::GoToDefinition"
-    }
+      "alt-enter": "editor::GoToDefinition",
+    },
   },
   {
     "context": "Editor && renaming",
     "bindings": {
-      "enter": "editor::ConfirmRename"
-    }
+      "enter": "editor::ConfirmRename",
+    },
   },
   {
     "context": "Editor && mode == full",
@@ -61,15 +62,15 @@
       "ctrl-shift-enter": "editor::NewlineBelow",
       "ctrl-enter": "editor::NewlineAbove",
       "ctrl-f": "buffer_search::Deploy",
-      "ctrl-h": ["buffer_search::Deploy", { "replace_enabled": true }]
-    }
+      "ctrl-h": ["buffer_search::Deploy", { "replace_enabled": true }],
+    },
   },
   {
     "context": "Editor && showing_completions",
     "bindings": {
       "enter": "editor::ConfirmCompletion",
-      "tab": "editor::ConfirmCompletion"
-    }
+      "tab": "editor::ConfirmCompletion",
+    },
   },
   {
     "context": "Editor && (showing_code_actions || showing_completions)",
@@ -77,20 +78,20 @@
       "up": "editor::ContextMenuPrevious",
       "down": "editor::ContextMenuNext",
       "pageup": "editor::ContextMenuFirst",
-      "pagedown": "editor::ContextMenuLast"
-    }
+      "pagedown": "editor::ContextMenuLast",
+    },
   },
   {
     "context": "Editor && showing_code_actions",
     "bindings": {
-      "enter": "editor::ConfirmCodeAction"
-    }
+      "enter": "editor::ConfirmCodeAction",
+    },
   },
   {
     "context": "Editor && !agent_diff",
     "bindings": {
-      "ctrl-alt-a": "git::StageFile"
-    }
+      "ctrl-alt-a": "git::StageAndNext",
+    },
   },
   {
     "context": "BufferSearchBar",
@@ -101,8 +102,8 @@
       "shift-enter": "search::SelectPreviousMatch",
       "alt-enter": "search::SelectAllMatches",
       "ctrl-f": "search::FocusSearch",
-      "ctrl-h": "search::ToggleReplace"
-    }
+      "ctrl-h": "search::ToggleReplace",
+    },
   },
   {
     "context": "ProjectSearchBar",
@@ -111,22 +112,22 @@
       "ctrl-shift-f": "search::FocusSearch",
       "ctrl-shift-h": "search::ToggleReplace",
       "alt-ctrl-g": "search::ToggleRegex",
-      "alt-ctrl-x": "search::ToggleRegex"
-    }
+      "alt-ctrl-x": "search::ToggleRegex",
+    },
   },
   {
     "context": "ProjectPanel",
     "bindings": {
       "left": "project_panel::CollapseSelectedEntry",
       "right": "project_panel::ExpandSelectedEntry",
-      "escape": "menu::Cancel"
-    }
+      "escape": "menu::Cancel",
+    },
   },
   {
     "context": "ProjectPanel && not_editing",
     "bindings": {
-      "enter": "project_panel::Open"
-    }
+      "enter": "project_panel::Open",
+    },
   },
   {
     "context": "Pane",
@@ -134,8 +135,8 @@
       "ctrl-tab": "pane::ActivateNextItem",
       "ctrl-shift-tab": "pane::ActivatePreviousItem",
       "ctrl-w": "pane::CloseActiveItem",
-      "ctrl-shift-f": "project_search::ToggleFocus"
-    }
+      "ctrl-shift-f": "project_search::ToggleFocus",
+    },
   },
   {
     "context": "TabSwitcher",
@@ -143,8 +144,8 @@
       "ctrl-up": "menu::SelectPrevious",
       "ctrl-down": "menu::SelectNext",
       "ctrl-shift-tab": "menu::SelectPrevious",
-      "ctrl-backspace": "tab_switcher::CloseSelectedItem"
-    }
+      "ctrl-backspace": "tab_switcher::CloseSelectedItem",
+    },
   },
   {
     "context": "Terminal",
@@ -158,8 +159,8 @@
       "ctrl-c": ["terminal::SendKeystroke", "ctrl-c"],
       "ctrl-shift-c": "terminal::Copy",
       "ctrl-shift-v": "terminal::Paste",
-      "ctrl-shift-t": "workspace::NewTerminal"
-    }
+      "ctrl-shift-t": "workspace::NewTerminal",
+    },
   },
   {
     "context": "Workspace",
@@ -170,12 +171,13 @@
       "ctrl-shift-f": "pane::DeploySearch",
       "ctrl-shift-h": ["pane::DeploySearch", { "replace_enabled": true }],
       "f5": "terminal_panel::Toggle",
+      "f6": "agent::ToggleFocus",
       "f8": "git_panel::ToggleFocus",
       "f9": "workspace::ToggleLeftDock",
       "f10": "workspace::ToggleRightDock",
       "alt-left": "workspace::ActivatePaneLeft",
-      "alt-right": "workspace::ActivatePaneRight"
-    }
+      "alt-right": "workspace::ActivatePaneRight",
+    },
   },
   {
     "context": "GitPanel && ChangesList",
@@ -183,12 +185,12 @@
       "escape": "git_panel::ToggleFocus",
       "ctrl-enter": "git::Commit",
       "space": "git::ToggleStaged",
-      "tab": "git_panel::FocusEditor"
-    }
+      "tab": "git_panel::FocusEditor",
+    },
   },
   {
     "context": "GitPanel && CommitEditor",
-    "use_key_equivalents": true
+    "use_key_equivalents": true,
   },
   {
     "context": "GitCommit > Editor",
@@ -196,16 +198,16 @@
       "escape": "menu::Cancel",
       "enter": "editor::Newline",
       "ctrl-enter": "git::Commit",
-      "alt-l": "git::GenerateCommitMessage"
-    }
+      "alt-l": "git::GenerateCommitMessage",
+    },
   },
   {
     "context": "GitDiff > Editor",
     "bindings": {
       "ctrl-enter": "git::Commit",
       "ctrl-space": "git::StageAll",
-      "ctrl-shift-space": "git::UnstageAll"
-    }
+      "ctrl-shift-space": "git::UnstageAll",
+    },
   },
   {
     "context": "GitPanel > Editor",
@@ -214,13 +216,67 @@
       "tab": "git_panel::FocusChanges",
       "shift-tab": "git_panel::FocusChanges",
       "enter": "editor::Newline",
-      "ctrl-enter": "git::Commit"
-    }
+      "ctrl-enter": "git::Commit",
+    },
   },
   {
     "context": "FileFinder || (FileFinder > Picker > Editor)",
     "bindings": {
-      "ctrl-p": "file_finder::Toggle"
-    }
-  }
+      "ctrl-p": "file_finder::Toggle",
+    },
+  },
+  {
+    "context": "ContextEditor > Editor",
+    "bindings": {
+      "enter": "assistant::ConfirmCommand",
+    },
+  },
+  {
+    "context": "AgentFeedbackMessageEditor > Editor",
+    "bindings": {
+      "escape": "menu::Cancel",
+      "enter": "menu::Confirm",
+      "alt-enter": "editor::Newline",
+    },
+  },
+  {
+    "context": "AcpThread > ModeSelector",
+    "bindings": {
+      "ctrl-enter": "menu::Confirm",
+    },
+  },
+  {
+    "context": "AcpThread > Editor",
+    "use_key_equivalents": true,
+    "bindings": {
+      "ctrl-enter": "agent::ChatWithFollow",
+    },
+  },
+  {
+    "context": "AcpThread > Editor && !use_modifier_to_send",
+    "use_key_equivalents": true,
+    "bindings": {
+      "enter": "agent::Chat",
+    },
+  },
+  {
+    "context": "AcpThread > Editor && use_modifier_to_send",
+    "use_key_equivalents": true,
+    "bindings": {
+      "ctrl-enter": "agent::Chat",
+      "enter": "editor::Newline",
+    },
+  },
+  {
+    "context": "Workspace",
+    "bindings": {
+      "ctrl-shift-d": "diagnostics::Deploy",
+    },
+  },
+  {
+    "context": "Editor",
+    "bindings": {
+      "ctrl-shift-e": "diagnostics::DeployCurrentFile",
+    },
+  },
 ]
