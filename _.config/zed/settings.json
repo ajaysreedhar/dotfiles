@@ -11,7 +11,6 @@
     "button": true,
     "dock": "right",
     "default_width": 640,
-    "default_view": "thread",
   },
   "auto_update": false,
   "autosave": "off",
@@ -83,6 +82,9 @@
     "show": "auto",
   },
   "preferred_line_length": 120,
+  "project_panel": {
+    "dock": "left",
+  },
   "show_whitespaces": "selection",
   "tab_size": 4,
   "terminal": {

@@ -226,12 +226,6 @@
     },
   },
   {
-    "context": "ContextEditor > Editor",
-    "bindings": {
-      "enter": "assistant::ConfirmCommand",
-    },
-  },
-  {
     "context": "AgentFeedbackMessageEditor > Editor",
     "bindings": {
       "escape": "menu::Cancel",
