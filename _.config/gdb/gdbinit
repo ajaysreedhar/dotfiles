@@ -1,0 +1,26 @@
+tui new-layout xpu {-horizontal asm 1 regs 1} 1 status 0 cmd 1
+set tui border-kind ascii
+
+define print_hex_array
+  set $i = 0
+  while $i < $arg1
+    printf "[%2d] = 0x%08x\n", $i, *(((int*)$arg0) + $i)
+    set $i = $i + 1
+  end
+end
+
+document print_hex_array
+  Prints a 32-bit int array with decimal indices and hex values.
+  Usage: print_hex_array <address> <count>
+end
+
+define xlhost
+  target remote localhost:1234
+  layout xpu
+end
+
+document xlhost
+    Shortcut to connect to a localhost target and display a preset debugging layout.
+    Usage: xlhost
+end
+
