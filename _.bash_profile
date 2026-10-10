@@ -71,3 +71,7 @@ fi
 # -------------------------------------------------------------
 PS1='\[\e[1;32m\][\u@\h]:\[\e[0;36m\][\w]\[\e[0m\]\$ '
 
+. "/home/ajay/.rust-lang/cargo/env"
+
+# Vite+ bin (https://viteplus.dev)
+. "$HOME/.vite-plus/env"
