@@ -1,16 +1,30 @@
 {
+  "vim_mode": false,
+  "agent": {
+    "default_profile": "write",
+    "default_model": {
+      "enable_thinking": false,
+      "provider": "google",
+      "model": "gemini-3-flash-preview",
+    },
+    "use_modifier_to_send": true,
+    "enabled": true,
+    "button": true,
+    "dock": "right",
+    "default_width": 640,
+  },
   "auto_update": false,
   "autosave": "off",
   "base_keymap": "None",
-  "buffer_font_size": 16,
+  "buffer_font_size": 15,
   "buffer_font_family": "JetBrainsMonoNL Nerd Font",
   "buffer_font_features": {
-    "calt": 0
+    "calt": 0,
   },
   "buffer_line_height": {
-    "custom": 1.5
+    "custom": 1.4,
   },
-  "disable_ai": true,
+  "disable_ai": false,
   "format_on_save": "on",
   "git_panel": {
     "button": true,
@@ -18,58 +32,75 @@
     "dock": "right",
     "fallback_branch_name": "main",
     "scrollbar": {
-      "show": null
+      "show": null,
     },
-    "status_style": "icon"
+    "status_style": "icon",
   },
-  "icon_theme": "Zed (Default)",
+  "icon_theme": {
+    "mode": "dark",
+    "light": "Zed (Default)",
+    "dark": "Zed (Default)",
+  },
   "languages": {
+    "YAML": {
+      "tab_size": 2,
+    },
     "C": {
-      "tab_size": 4
+      "tab_size": 4,
     },
     "CSS": {
       "tab_size": 2,
-      "format_on_save": "on"
+      "format_on_save": "on",
     },
     "Go": {
-      "tab_size": 4
+      "tab_size": 4,
     },
     "JavaScript": {
       "tab_size": 2,
-      "format_on_save": "off"
+      "format_on_save": "off",
     },
     "JSON": {
       "tab_size": 2,
-      "format_on_save": "on"
+      "format_on_save": "on",
     },
     "JSONC": {
       "tab_size": 2,
-      "format_on_save": "on"
+      "format_on_save": "on",
     },
     "TypeScript": {
       "tab_size": 2,
-      "format_on_save": "on"
-    }
+      "format_on_save": "on",
+    },
+  },
+  "lsp": {
+    "gopls": {
+      "initialization_options": {
+        "buildFlags": ["-tags=integration"],
+      },
+    },
   },
   "minimap": {
-    "show": "auto"
+    "show": "auto",
   },
   "preferred_line_length": 120,
+  "project_panel": {
+    "dock": "left",
+  },
   "show_whitespaces": "selection",
   "tab_size": 4,
   "terminal": {
     "font_family": "JetBrainsMonoNL Nerd Font",
     "font_size": 16,
-    "line_height": "standard"
+    "line_height": "standard",
   },
   "telemetry": {
     "diagnostics": false,
-    "metrics": false
+    "metrics": false,
   },
   "theme": {
-    "mode": "system",
+    "mode": "dark",
     "light": "One Light",
-    "dark": "Charcoal Default"
+    "dark": "Charcoal Default",
   },
-  "ui_font_size": 16
+  "ui_font_size": 16,
 }
