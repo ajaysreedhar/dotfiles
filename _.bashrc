@@ -66,4 +66,3 @@ unset prompt_crumb
 # -------------------------------------------------------------
 alias gedit='gnome-text-editor'
 alias flatpax='flatpak --installation=extras'
-
